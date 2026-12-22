@@ -27,7 +27,7 @@ Alongside Inès Harvey, I run the [OpenAI Student Collective at Durham](https://
 
 ## Open source
 
-![2026 contributions to external open-source projects: 20 merged PRs, including 8 in data engines, 5 in agent tooling, and 7 in developer tooling](assets/open-source-2026-compact.svg)
+![2026 contributions to external open-source projects: 20 merged PRs, including 8 in data engines, 5 in agent tooling, and 7 in developer tooling](assets/open-source-2026-20-merged.svg)
 
 - **Data engines:** [DataFusion](https://github.com/apache/datafusion/pull/24409) (Spark decimal semantics); Arrow Rust ([cast-module refactor](https://github.com/apache/arrow-rs/pull/11074), [benchmark overflow](https://github.com/apache/arrow-rs/pull/11175), [MIT attribution](https://github.com/apache/arrow-rs/pull/11151), [list null validation](https://github.com/apache/arrow-rs/pull/11178), [timestamps without seconds](https://github.com/apache/arrow-rs/pull/11179)); and Ballista ([benchmark failure artifacts](https://github.com/apache/datafusion-ballista/pull/2460), [scheduler vcore refunds](https://github.com/apache/datafusion-ballista/pull/2477)).
 - **Agent tooling:** [MCP Registry](https://github.com/modelcontextprotocol/registry/pull/1470) (remote-URL validation for private-network hosts), [FastMCP](https://github.com/punkpeye/fastmcp/pull/296) (resource subscriptions), mcp-atlassian ([Jira parent updates](https://github.com/sooperset/mcp-atlassian/pull/1518), [Jira formatting](https://github.com/sooperset/mcp-atlassian/pull/1590)), and [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/229) (fix for agents configured with one path).
