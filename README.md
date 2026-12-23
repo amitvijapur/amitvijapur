@@ -49,4 +49,4 @@ Alongside Inès Harvey, I run the [OpenAI Student Collective at Durham](https://
 
 ## Beyond code
 
-I'm also Co-Founder and CTO of Dragonfly, where I'm working on AI coaching for sport. Before Durham, I was a software engineering intern at Accenture Singapore and a 3rd Sergeant in the Singapore Army's Military Police, leading a 10-person team. Outside the terminal, I run long distances, take street photos, play guitar, and care a little too much about coffee.
+Before Durham, I was a software engineering intern at Accenture Singapore and a 3rd Sergeant in the Singapore Army's Military Police, leading a 10-person team. Outside the terminal, I run long distances, take street photos, play guitar, and care a little too much about coffee.
