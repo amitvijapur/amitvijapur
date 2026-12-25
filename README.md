@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Amit 👋
+# <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hi-amit-dark.svg"><img src="./assets/hi-amit-light.svg" alt="Hi, I’m Amit"></picture> 👋
 
 **Computer Science at Durham · OpenAI Student Collective Campus Lead · Agent infrastructure**
 
