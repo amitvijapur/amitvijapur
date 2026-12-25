@@ -23,7 +23,7 @@ I build agent infrastructure, evaluate trading systems, and fix the open-source 
 
 ## On campus
 
-Alongside Inès Harvey, I run the [OpenAI Student Collective at Durham](https://openai.com/student-collective/). We organise hands-on workshops, drop-in Studio Sessions and showcases for students across disciplines. [Our term recap](https://www.linkedin.com/posts/amitvijapur_500-attendees-across-our-openai-student-collective-activity-7537171272548470787-4HNC) covers what we ran and learned.
+I run the [OpenAI Student Collective at Durham](https://openai.com/student-collective/). We organise hands-on workshops, drop-in Studio Sessions and showcases for students across disciplines. [Our term recap](https://www.linkedin.com/posts/amitvijapur_500-attendees-across-our-openai-student-collective-activity-7537171272548470787-4HNC) covers what we ran and learned.
 
 ## Open source
 
